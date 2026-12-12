@@ -167,14 +167,14 @@ NovaKrishi was built as a technology-driven solution to create a more transparen
 
 ---
 
-## 📷 Screenshots
+<!--## 📷 Screenshots
 
 Add application screenshots here.
 
 | Home | Marketplace | Weather |
 |------|------------|----------|
 | Screenshot | Screenshot | Screenshot |
-
+-->
 ---
 
 ## 👥 Team
